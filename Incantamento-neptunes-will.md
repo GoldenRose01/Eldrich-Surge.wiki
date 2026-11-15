@@ -9,13 +9,13 @@ Aggiunge 5 danni per livello al tridente in mischia e al lancio.
 | Proprietà | Valore predefinito |
 | --- | --- |
 | Identificatore | `eldrich-surge:neptunes_will` |
-| Livello massimo | 3 |
+| Livello massimo | 5 |
 | Classe dichiarata | Legendary |
 | Oggetti — regola configuratore | `#minecraft:enchantable/trident` |
 | Oggetti — datapack | `#minecraft:enchantable/trident` |
 | Slot dichiarati | `hand` |
-| Peso nel datapack | 1 |
-| Gruppo esclusivo dichiarato | — |
+| Peso nel datapack | 2 |
+| Gruppo esclusivo dichiarato | `#eldrich-surge:additional_damage` |
 
 ## Effetto e utilizzo
 
@@ -29,7 +29,7 @@ Le impostazioni di disponibilità, rarità e compatibilità del mondo possono re
 
 ## Compatibilità
 
-Nessun altro incantamento risolto da un gruppo esclusivo in questa definizione. Restano applicabili le regole degli oggetti e le incompatibilità impostate nel mondo.
+L’`exclusive_set` del datapack include: [Blade of Apocalypse](Incantamento-blade-of-apocalypse), [Comet Slam](Incantamento-comet-slam), [Gream Reaper](Incantamento-gream-reaper), [Heavy Impact](Incantamento-heavy-impact), [Katana](Incantamento-katana), [Star Fate](Incantamento-star-fate), `minecraft:breach`, `minecraft:density`, `minecraft:impaling`, `minecraft:wind_burst`.
 
 Consulta [Compatibilità](Compatibilita) per la distinzione fra gruppi dichiarati, componenti di fusione e regole personalizzate.
 
@@ -40,6 +40,21 @@ Consulta [Compatibilità](Compatibilita) per la distinzione fra gruppi dichiarat
 
 ```json
 {
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "eldrich-surge:logarithmic_level",
+          "base": 2.5,
+          "per_level_above_first": 2.5,
+          "max_level": 5
+        },
+        "attribute": "minecraft:attack_damage",
+        "id": "eldrich-surge:neptunes_will",
+        "operation": "add_value"
+      }
+    ]
+  },
   "min_cost": {
     "base": 20,
     "per_level_above_first": 7
@@ -48,7 +63,7 @@ Consulta [Compatibilità](Compatibilita) per la distinzione fra gruppi dichiarat
     "base": 50,
     "per_level_above_first": 10
   },
-  "anvil_cost": 2
+  "anvil_cost": 5
 }
 ```
 
@@ -62,7 +77,6 @@ Consulta [Compatibilità](Compatibilita) per la distinzione fra gruppi dichiarat
 <details>
 <summary>Meccaniche che consultano questo ID</summary>
 
-- [AdditionalDamageCalculator.java](https://github.com/GoldenRose01/Eldrich-Surge/blob/main/src/main/java/eldritch/surge/combat/AdditionalDamageCalculator.java)
 - [CreativeEnchantmentClassifier.java](https://github.com/GoldenRose01/Eldrich-Surge/blob/main/src/main/java/eldritch/surge/creative/CreativeEnchantmentClassifier.java)
 - [ThrownTridentMixin.java](https://github.com/GoldenRose01/Eldrich-Surge/blob/main/src/main/java/eldritch/surge/mixin/ThrownTridentMixin.java)
 

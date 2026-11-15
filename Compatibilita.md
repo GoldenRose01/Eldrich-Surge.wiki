@@ -12,7 +12,7 @@ Il datapack dichiara `exclusive_set`; le impostazioni del mondo aggiungono regol
 
 ## Categorie per effetto (1.7.1)
 
-I tag `eldrich-surge:category/` raggruppano i 118 incantesimi per effetto: combat, curse, damage, durability, elemental, experience, fishing, healing, loot, mining, movement, protection, ranged, special e utility. Sono gruppi descrittivi per datapack e integrazioni: non sono exclusive_set e non aggiungono incompatibilità né filtri automatici in EnchLib.
+I tag `eldrich-surge:category/` raggruppano i 119 incantesimi per effetto: combat, curse, damage, durability, elemental, experience, fishing, healing, loot, mining, movement, protection, ranged, special e utility. Sono gruppi descrittivi per datapack e integrazioni: non sono exclusive_set e non aggiungono incompatibilità né filtri automatici in EnchLib.
 
 Fragility, Perish, Spider, Target e The Forest sono inoltre incluse nel tag minecraft:curse dalla 1.7.1.
 
@@ -20,7 +20,7 @@ Fragility, Perish, Spider, Target e The Forest sono inoltre incluse nel tag mine
 
 | Tag | Componenti |
 | --- | --- |
-| `eldrich-surge:additional_damage` | [Blade of Apocalypse](Incantamento-blade-of-apocalypse), [Comet Slam](Incantamento-comet-slam), [Gream Reaper](Incantamento-gream-reaper), [Heavy Impact](Incantamento-heavy-impact), [Katana](Incantamento-katana), [Star Fate](Incantamento-star-fate), `minecraft:breach`, `minecraft:density`, `minecraft:impaling`, `minecraft:wind_burst` |
+| `eldrich-surge:additional_damage` | [Blade of Apocalypse](Incantamento-blade-of-apocalypse), [Comet Slam](Incantamento-comet-slam), [Gream Reaper](Incantamento-gream-reaper), [Heavy Impact](Incantamento-heavy-impact), [Katana](Incantamento-katana), [Neptune's Will](Incantamento-neptunes-will), [Star Fate](Incantamento-star-fate), `minecraft:breach`, `minecraft:density`, `minecraft:impaling`, `minecraft:wind_burst` |
 | `eldrich-surge:aspect` | [Heartseeker](Incantamento-heartseeker), `minecraft:fire_aspect` |
 | `eldrich-surge:blessings` | [Blessing of the Night](Incantamento-blessing-of-the-night), [End Blessing](Incantamento-end-blessing), [Hell Blessing](Incantamento-hell-blessing), [Sun Blessing](Incantamento-sun-blessing), [Vision Blessing](Incantamento-vision-blessing), [Seeker Blessing](Incantamento-seeker-blessing) |
 | `eldrich-surge:falling` | [Soft Falling](Incantamento-soft-falling), [Soil Falling](Incantamento-soil-falling) |

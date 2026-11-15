@@ -46,7 +46,8 @@ Consulta [Compatibilità](Compatibilita) per la distinzione fra gruppi dichiarat
     "minecraft:attributes": [
       {
         "amount": {
-          "type": "minecraft:linear",
+          "type": "eldrich-surge:logarithmic_level",
+          "max_level": 3,
           "base": 1.0,
           "per_level_above_first": 1.0
         },
@@ -74,10 +75,3 @@ Consulta [Compatibilità](Compatibilita) per la distinzione fra gruppi dichiarat
 
 - [Definizione Java](https://github.com/GoldenRose01/Eldrich-Surge/blob/main/src/main/java/eldritch/surge/enchantment/ench/SmithcraftsEnchantment.java)
 - [Definizione datapack](https://github.com/GoldenRose01/Eldrich-Surge/blob/main/src/main/resources/data/eldrich-surge/enchantment/smithcrafts.json)
-
-<details>
-<summary>Meccaniche che consultano questo ID</summary>
-
-- [PassiveEnchantmentMechanics.java](https://github.com/GoldenRose01/Eldrich-Surge/blob/main/src/main/java/eldritch/surge/enchantment/mechanics/PassiveEnchantmentMechanics.java)
-
-</details>

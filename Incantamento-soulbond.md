@@ -65,6 +65,7 @@ Consulta [Compatibilità](Compatibilita) per la distinzione fra gruppi dichiarat
 <details>
 <summary>Meccaniche che consultano questo ID</summary>
 
+- [ServerPlayerRespawnMixin.java](https://github.com/GoldenRose01/Eldrich-Surge/blob/main/src/main/java/eldritch/surge/mixin/ServerPlayerRespawnMixin.java)
 - [SoulbondPlayerMixin.java](https://github.com/GoldenRose01/Eldrich-Surge/blob/main/src/main/java/eldritch/surge/mixin/SoulbondPlayerMixin.java)
 
 </details>
